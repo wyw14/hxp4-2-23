@@ -7,7 +7,9 @@ document.addEventListener('DOMContentLoaded', () => {
     <div id="app-header"></div>
     <div class="game-container">
       <div class="game-main">
-        <div id="hex-container"></div>
+        <div class="hex-container-wrapper">
+          <div id="hex-container"></div>
+        </div>
       </div>
       <div class="game-panel" id="panel-container"></div>
     </div>

@@ -4315,6 +4315,3298 @@
       "status": "playing",
       "createdAt": 1781643845593,
       "updatedAt": 1781643845594
+    },
+    "31f52b6b-2c17-40d0-8ac7-9251bdbacbd9": {
+      "id": "31f52b6b-2c17-40d0-8ac7-9251bdbacbd9",
+      "level": 1,
+      "gridRadius": 3,
+      "cells": {
+        "-3,0": {
+          "coord": {
+            "q": -3,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-3,1": {
+          "coord": {
+            "q": -3,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-3,2": {
+          "coord": {
+            "q": -3,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-3,3": {
+          "coord": {
+            "q": -3,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-2,-1": {
+          "coord": {
+            "q": -2,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-2,0": {
+          "coord": {
+            "q": -2,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-2,1": {
+          "coord": {
+            "q": -2,
+            "r": 1
+          },
+          "type": "polluted"
+        },
+        "-2,2": {
+          "coord": {
+            "q": -2,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-2,3": {
+          "coord": {
+            "q": -2,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-1,-2": {
+          "coord": {
+            "q": -1,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "-1,-1": {
+          "coord": {
+            "q": -1,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-1,0": {
+          "coord": {
+            "q": -1,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-1,1": {
+          "coord": {
+            "q": -1,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-1,2": {
+          "coord": {
+            "q": -1,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-1,3": {
+          "coord": {
+            "q": -1,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "0,-3": {
+          "coord": {
+            "q": 0,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "0,-2": {
+          "coord": {
+            "q": 0,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "0,-1": {
+          "coord": {
+            "q": 0,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "0,0": {
+          "coord": {
+            "q": 0,
+            "r": 0
+          },
+          "type": "start"
+        },
+        "0,1": {
+          "coord": {
+            "q": 0,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "0,2": {
+          "coord": {
+            "q": 0,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "0,3": {
+          "coord": {
+            "q": 0,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "1,-3": {
+          "coord": {
+            "q": 1,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "1,-2": {
+          "coord": {
+            "q": 1,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "1,-1": {
+          "coord": {
+            "q": 1,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "1,0": {
+          "coord": {
+            "q": 1,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "1,1": {
+          "coord": {
+            "q": 1,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "1,2": {
+          "coord": {
+            "q": 1,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "2,-3": {
+          "coord": {
+            "q": 2,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "2,-2": {
+          "coord": {
+            "q": 2,
+            "r": -2
+          },
+          "type": "polluted"
+        },
+        "2,-1": {
+          "coord": {
+            "q": 2,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "2,0": {
+          "coord": {
+            "q": 2,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "2,1": {
+          "coord": {
+            "q": 2,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "3,-3": {
+          "coord": {
+            "q": 3,
+            "r": -3
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_1"
+        },
+        "3,-2": {
+          "coord": {
+            "q": 3,
+            "r": -2
+          },
+          "type": "polluted"
+        },
+        "3,-1": {
+          "coord": {
+            "q": 3,
+            "r": -1
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_0"
+        },
+        "3,0": {
+          "coord": {
+            "q": 3,
+            "r": 0
+          },
+          "type": "empty"
+        }
+      },
+      "nutrients": [
+        "nutrient_0",
+        "nutrient_1"
+      ],
+      "connectedNutrients": [],
+      "startCoord": {
+        "q": 0,
+        "r": 0
+      },
+      "myceliumCells": [
+        {
+          "q": 0,
+          "r": 0
+        }
+      ],
+      "steps": 0,
+      "optimalSteps": 8,
+      "status": "playing",
+      "createdAt": 1781665358294,
+      "updatedAt": 1781665358296
+    },
+    "b7a2155c-2fd7-4018-b574-19181d12f03c": {
+      "id": "b7a2155c-2fd7-4018-b574-19181d12f03c",
+      "level": 5,
+      "gridRadius": 6,
+      "cells": {
+        "-6,0": {
+          "coord": {
+            "q": -6,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-6,1": {
+          "coord": {
+            "q": -6,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-6,2": {
+          "coord": {
+            "q": -6,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-6,3": {
+          "coord": {
+            "q": -6,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-6,4": {
+          "coord": {
+            "q": -6,
+            "r": 4
+          },
+          "type": "empty"
+        },
+        "-6,5": {
+          "coord": {
+            "q": -6,
+            "r": 5
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_2"
+        },
+        "-6,6": {
+          "coord": {
+            "q": -6,
+            "r": 6
+          },
+          "type": "empty"
+        },
+        "-5,-1": {
+          "coord": {
+            "q": -5,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-5,0": {
+          "coord": {
+            "q": -5,
+            "r": 0
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_0"
+        },
+        "-5,1": {
+          "coord": {
+            "q": -5,
+            "r": 1
+          },
+          "type": "polluted"
+        },
+        "-5,2": {
+          "coord": {
+            "q": -5,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-5,3": {
+          "coord": {
+            "q": -5,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-5,4": {
+          "coord": {
+            "q": -5,
+            "r": 4
+          },
+          "type": "empty"
+        },
+        "-5,5": {
+          "coord": {
+            "q": -5,
+            "r": 5
+          },
+          "type": "empty"
+        },
+        "-5,6": {
+          "coord": {
+            "q": -5,
+            "r": 6
+          },
+          "type": "empty"
+        },
+        "-4,-2": {
+          "coord": {
+            "q": -4,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "-4,-1": {
+          "coord": {
+            "q": -4,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-4,0": {
+          "coord": {
+            "q": -4,
+            "r": 0
+          },
+          "type": "polluted"
+        },
+        "-4,1": {
+          "coord": {
+            "q": -4,
+            "r": 1
+          },
+          "type": "polluted"
+        },
+        "-4,2": {
+          "coord": {
+            "q": -4,
+            "r": 2
+          },
+          "type": "polluted"
+        },
+        "-4,3": {
+          "coord": {
+            "q": -4,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-4,4": {
+          "coord": {
+            "q": -4,
+            "r": 4
+          },
+          "type": "polluted"
+        },
+        "-4,5": {
+          "coord": {
+            "q": -4,
+            "r": 5
+          },
+          "type": "empty"
+        },
+        "-4,6": {
+          "coord": {
+            "q": -4,
+            "r": 6
+          },
+          "type": "empty"
+        },
+        "-3,-3": {
+          "coord": {
+            "q": -3,
+            "r": -3
+          },
+          "type": "polluted"
+        },
+        "-3,-2": {
+          "coord": {
+            "q": -3,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "-3,-1": {
+          "coord": {
+            "q": -3,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-3,0": {
+          "coord": {
+            "q": -3,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-3,1": {
+          "coord": {
+            "q": -3,
+            "r": 1
+          },
+          "type": "polluted"
+        },
+        "-3,2": {
+          "coord": {
+            "q": -3,
+            "r": 2
+          },
+          "type": "polluted"
+        },
+        "-3,3": {
+          "coord": {
+            "q": -3,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-3,4": {
+          "coord": {
+            "q": -3,
+            "r": 4
+          },
+          "type": "empty"
+        },
+        "-3,5": {
+          "coord": {
+            "q": -3,
+            "r": 5
+          },
+          "type": "polluted"
+        },
+        "-3,6": {
+          "coord": {
+            "q": -3,
+            "r": 6
+          },
+          "type": "empty"
+        },
+        "-2,-4": {
+          "coord": {
+            "q": -2,
+            "r": -4
+          },
+          "type": "empty"
+        },
+        "-2,-3": {
+          "coord": {
+            "q": -2,
+            "r": -3
+          },
+          "type": "polluted"
+        },
+        "-2,-2": {
+          "coord": {
+            "q": -2,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "-2,-1": {
+          "coord": {
+            "q": -2,
+            "r": -1
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_3"
+        },
+        "-2,0": {
+          "coord": {
+            "q": -2,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-2,1": {
+          "coord": {
+            "q": -2,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-2,2": {
+          "coord": {
+            "q": -2,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-2,3": {
+          "coord": {
+            "q": -2,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-2,4": {
+          "coord": {
+            "q": -2,
+            "r": 4
+          },
+          "type": "empty"
+        },
+        "-2,5": {
+          "coord": {
+            "q": -2,
+            "r": 5
+          },
+          "type": "empty"
+        },
+        "-2,6": {
+          "coord": {
+            "q": -2,
+            "r": 6
+          },
+          "type": "empty"
+        },
+        "-1,-5": {
+          "coord": {
+            "q": -1,
+            "r": -5
+          },
+          "type": "empty"
+        },
+        "-1,-4": {
+          "coord": {
+            "q": -1,
+            "r": -4
+          },
+          "type": "polluted"
+        },
+        "-1,-3": {
+          "coord": {
+            "q": -1,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "-1,-2": {
+          "coord": {
+            "q": -1,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "-1,-1": {
+          "coord": {
+            "q": -1,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-1,0": {
+          "coord": {
+            "q": -1,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-1,1": {
+          "coord": {
+            "q": -1,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-1,2": {
+          "coord": {
+            "q": -1,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-1,3": {
+          "coord": {
+            "q": -1,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-1,4": {
+          "coord": {
+            "q": -1,
+            "r": 4
+          },
+          "type": "empty"
+        },
+        "-1,5": {
+          "coord": {
+            "q": -1,
+            "r": 5
+          },
+          "type": "empty"
+        },
+        "-1,6": {
+          "coord": {
+            "q": -1,
+            "r": 6
+          },
+          "type": "empty"
+        },
+        "0,-6": {
+          "coord": {
+            "q": 0,
+            "r": -6
+          },
+          "type": "polluted"
+        },
+        "0,-5": {
+          "coord": {
+            "q": 0,
+            "r": -5
+          },
+          "type": "empty"
+        },
+        "0,-4": {
+          "coord": {
+            "q": 0,
+            "r": -4
+          },
+          "type": "empty"
+        },
+        "0,-3": {
+          "coord": {
+            "q": 0,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "0,-2": {
+          "coord": {
+            "q": 0,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "0,-1": {
+          "coord": {
+            "q": 0,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "0,0": {
+          "coord": {
+            "q": 0,
+            "r": 0
+          },
+          "type": "start"
+        },
+        "0,1": {
+          "coord": {
+            "q": 0,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "0,2": {
+          "coord": {
+            "q": 0,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "0,3": {
+          "coord": {
+            "q": 0,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "0,4": {
+          "coord": {
+            "q": 0,
+            "r": 4
+          },
+          "type": "empty"
+        },
+        "0,5": {
+          "coord": {
+            "q": 0,
+            "r": 5
+          },
+          "type": "polluted"
+        },
+        "0,6": {
+          "coord": {
+            "q": 0,
+            "r": 6
+          },
+          "type": "empty"
+        },
+        "1,-6": {
+          "coord": {
+            "q": 1,
+            "r": -6
+          },
+          "type": "empty"
+        },
+        "1,-5": {
+          "coord": {
+            "q": 1,
+            "r": -5
+          },
+          "type": "empty"
+        },
+        "1,-4": {
+          "coord": {
+            "q": 1,
+            "r": -4
+          },
+          "type": "empty"
+        },
+        "1,-3": {
+          "coord": {
+            "q": 1,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "1,-2": {
+          "coord": {
+            "q": 1,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "1,-1": {
+          "coord": {
+            "q": 1,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "1,0": {
+          "coord": {
+            "q": 1,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "1,1": {
+          "coord": {
+            "q": 1,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "1,2": {
+          "coord": {
+            "q": 1,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "1,3": {
+          "coord": {
+            "q": 1,
+            "r": 3
+          },
+          "type": "polluted"
+        },
+        "1,4": {
+          "coord": {
+            "q": 1,
+            "r": 4
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_4"
+        },
+        "1,5": {
+          "coord": {
+            "q": 1,
+            "r": 5
+          },
+          "type": "empty"
+        },
+        "2,-6": {
+          "coord": {
+            "q": 2,
+            "r": -6
+          },
+          "type": "empty"
+        },
+        "2,-5": {
+          "coord": {
+            "q": 2,
+            "r": -5
+          },
+          "type": "empty"
+        },
+        "2,-4": {
+          "coord": {
+            "q": 2,
+            "r": -4
+          },
+          "type": "empty"
+        },
+        "2,-3": {
+          "coord": {
+            "q": 2,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "2,-2": {
+          "coord": {
+            "q": 2,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "2,-1": {
+          "coord": {
+            "q": 2,
+            "r": -1
+          },
+          "type": "polluted"
+        },
+        "2,0": {
+          "coord": {
+            "q": 2,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "2,1": {
+          "coord": {
+            "q": 2,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "2,2": {
+          "coord": {
+            "q": 2,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "2,3": {
+          "coord": {
+            "q": 2,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "2,4": {
+          "coord": {
+            "q": 2,
+            "r": 4
+          },
+          "type": "empty"
+        },
+        "3,-6": {
+          "coord": {
+            "q": 3,
+            "r": -6
+          },
+          "type": "empty"
+        },
+        "3,-5": {
+          "coord": {
+            "q": 3,
+            "r": -5
+          },
+          "type": "empty"
+        },
+        "3,-4": {
+          "coord": {
+            "q": 3,
+            "r": -4
+          },
+          "type": "empty"
+        },
+        "3,-3": {
+          "coord": {
+            "q": 3,
+            "r": -3
+          },
+          "type": "polluted"
+        },
+        "3,-2": {
+          "coord": {
+            "q": 3,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "3,-1": {
+          "coord": {
+            "q": 3,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "3,0": {
+          "coord": {
+            "q": 3,
+            "r": 0
+          },
+          "type": "polluted"
+        },
+        "3,1": {
+          "coord": {
+            "q": 3,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "3,2": {
+          "coord": {
+            "q": 3,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "3,3": {
+          "coord": {
+            "q": 3,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "4,-6": {
+          "coord": {
+            "q": 4,
+            "r": -6
+          },
+          "type": "empty"
+        },
+        "4,-5": {
+          "coord": {
+            "q": 4,
+            "r": -5
+          },
+          "type": "empty"
+        },
+        "4,-4": {
+          "coord": {
+            "q": 4,
+            "r": -4
+          },
+          "type": "empty"
+        },
+        "4,-3": {
+          "coord": {
+            "q": 4,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "4,-2": {
+          "coord": {
+            "q": 4,
+            "r": -2
+          },
+          "type": "polluted"
+        },
+        "4,-1": {
+          "coord": {
+            "q": 4,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "4,0": {
+          "coord": {
+            "q": 4,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "4,1": {
+          "coord": {
+            "q": 4,
+            "r": 1
+          },
+          "type": "polluted"
+        },
+        "4,2": {
+          "coord": {
+            "q": 4,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "5,-6": {
+          "coord": {
+            "q": 5,
+            "r": -6
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_1"
+        },
+        "5,-5": {
+          "coord": {
+            "q": 5,
+            "r": -5
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_5"
+        },
+        "5,-4": {
+          "coord": {
+            "q": 5,
+            "r": -4
+          },
+          "type": "polluted"
+        },
+        "5,-3": {
+          "coord": {
+            "q": 5,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "5,-2": {
+          "coord": {
+            "q": 5,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "5,-1": {
+          "coord": {
+            "q": 5,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "5,0": {
+          "coord": {
+            "q": 5,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "5,1": {
+          "coord": {
+            "q": 5,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "6,-6": {
+          "coord": {
+            "q": 6,
+            "r": -6
+          },
+          "type": "empty"
+        },
+        "6,-5": {
+          "coord": {
+            "q": 6,
+            "r": -5
+          },
+          "type": "empty"
+        },
+        "6,-4": {
+          "coord": {
+            "q": 6,
+            "r": -4
+          },
+          "type": "empty"
+        },
+        "6,-3": {
+          "coord": {
+            "q": 6,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "6,-2": {
+          "coord": {
+            "q": 6,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "6,-1": {
+          "coord": {
+            "q": 6,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "6,0": {
+          "coord": {
+            "q": 6,
+            "r": 0
+          },
+          "type": "empty"
+        }
+      },
+      "nutrients": [
+        "nutrient_0",
+        "nutrient_1",
+        "nutrient_2",
+        "nutrient_3",
+        "nutrient_4",
+        "nutrient_5"
+      ],
+      "connectedNutrients": [],
+      "startCoord": {
+        "q": 0,
+        "r": 0
+      },
+      "myceliumCells": [
+        {
+          "q": 0,
+          "r": 0
+        }
+      ],
+      "steps": 0,
+      "optimalSteps": 28,
+      "status": "playing",
+      "createdAt": 1781665375124,
+      "updatedAt": 1781665375125
+    },
+    "fc59934c-b06a-4d41-9dec-838a888c851e": {
+      "id": "fc59934c-b06a-4d41-9dec-838a888c851e",
+      "level": 1,
+      "gridRadius": 3,
+      "cells": {
+        "-3,0": {
+          "coord": {
+            "q": -3,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-3,1": {
+          "coord": {
+            "q": -3,
+            "r": 1
+          },
+          "type": "polluted"
+        },
+        "-3,2": {
+          "coord": {
+            "q": -3,
+            "r": 2
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_1"
+        },
+        "-3,3": {
+          "coord": {
+            "q": -3,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-2,-1": {
+          "coord": {
+            "q": -2,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-2,0": {
+          "coord": {
+            "q": -2,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-2,1": {
+          "coord": {
+            "q": -2,
+            "r": 1
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_0"
+        },
+        "-2,2": {
+          "coord": {
+            "q": -2,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-2,3": {
+          "coord": {
+            "q": -2,
+            "r": 3
+          },
+          "type": "polluted"
+        },
+        "-1,-2": {
+          "coord": {
+            "q": -1,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "-1,-1": {
+          "coord": {
+            "q": -1,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-1,0": {
+          "coord": {
+            "q": -1,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-1,1": {
+          "coord": {
+            "q": -1,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-1,2": {
+          "coord": {
+            "q": -1,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-1,3": {
+          "coord": {
+            "q": -1,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "0,-3": {
+          "coord": {
+            "q": 0,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "0,-2": {
+          "coord": {
+            "q": 0,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "0,-1": {
+          "coord": {
+            "q": 0,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "0,0": {
+          "coord": {
+            "q": 0,
+            "r": 0
+          },
+          "type": "start"
+        },
+        "0,1": {
+          "coord": {
+            "q": 0,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "0,2": {
+          "coord": {
+            "q": 0,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "0,3": {
+          "coord": {
+            "q": 0,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "1,-3": {
+          "coord": {
+            "q": 1,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "1,-2": {
+          "coord": {
+            "q": 1,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "1,-1": {
+          "coord": {
+            "q": 1,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "1,0": {
+          "coord": {
+            "q": 1,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "1,1": {
+          "coord": {
+            "q": 1,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "1,2": {
+          "coord": {
+            "q": 1,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "2,-3": {
+          "coord": {
+            "q": 2,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "2,-2": {
+          "coord": {
+            "q": 2,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "2,-1": {
+          "coord": {
+            "q": 2,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "2,0": {
+          "coord": {
+            "q": 2,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "2,1": {
+          "coord": {
+            "q": 2,
+            "r": 1
+          },
+          "type": "polluted"
+        },
+        "3,-3": {
+          "coord": {
+            "q": 3,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "3,-2": {
+          "coord": {
+            "q": 3,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "3,-1": {
+          "coord": {
+            "q": 3,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "3,0": {
+          "coord": {
+            "q": 3,
+            "r": 0
+          },
+          "type": "empty"
+        }
+      },
+      "nutrients": [
+        "nutrient_0",
+        "nutrient_1"
+      ],
+      "connectedNutrients": [],
+      "startCoord": {
+        "q": 0,
+        "r": 0
+      },
+      "myceliumCells": [
+        {
+          "q": 0,
+          "r": 0
+        }
+      ],
+      "steps": 0,
+      "optimalSteps": 3,
+      "status": "playing",
+      "createdAt": 1781666533988,
+      "updatedAt": 1781666533989
+    },
+    "5b313f90-4c7b-4b3a-a6f3-a731b6b90ea7": {
+      "id": "5b313f90-4c7b-4b3a-a6f3-a731b6b90ea7",
+      "level": 1,
+      "gridRadius": 3,
+      "cells": {
+        "-3,0": {
+          "coord": {
+            "q": -3,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-3,1": {
+          "coord": {
+            "q": -3,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-3,2": {
+          "coord": {
+            "q": -3,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-3,3": {
+          "coord": {
+            "q": -3,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-2,-1": {
+          "coord": {
+            "q": -2,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-2,0": {
+          "coord": {
+            "q": -2,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-2,1": {
+          "coord": {
+            "q": -2,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-2,2": {
+          "coord": {
+            "q": -2,
+            "r": 2
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_1"
+        },
+        "-2,3": {
+          "coord": {
+            "q": -2,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-1,-2": {
+          "coord": {
+            "q": -1,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "-1,-1": {
+          "coord": {
+            "q": -1,
+            "r": -1
+          },
+          "type": "polluted"
+        },
+        "-1,0": {
+          "coord": {
+            "q": -1,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-1,1": {
+          "coord": {
+            "q": -1,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-1,2": {
+          "coord": {
+            "q": -1,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-1,3": {
+          "coord": {
+            "q": -1,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "0,-3": {
+          "coord": {
+            "q": 0,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "0,-2": {
+          "coord": {
+            "q": 0,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "0,-1": {
+          "coord": {
+            "q": 0,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "0,0": {
+          "coord": {
+            "q": 0,
+            "r": 0
+          },
+          "type": "start"
+        },
+        "0,1": {
+          "coord": {
+            "q": 0,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "0,2": {
+          "coord": {
+            "q": 0,
+            "r": 2
+          },
+          "type": "polluted"
+        },
+        "0,3": {
+          "coord": {
+            "q": 0,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "1,-3": {
+          "coord": {
+            "q": 1,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "1,-2": {
+          "coord": {
+            "q": 1,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "1,-1": {
+          "coord": {
+            "q": 1,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "1,0": {
+          "coord": {
+            "q": 1,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "1,1": {
+          "coord": {
+            "q": 1,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "1,2": {
+          "coord": {
+            "q": 1,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "2,-3": {
+          "coord": {
+            "q": 2,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "2,-2": {
+          "coord": {
+            "q": 2,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "2,-1": {
+          "coord": {
+            "q": 2,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "2,0": {
+          "coord": {
+            "q": 2,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "2,1": {
+          "coord": {
+            "q": 2,
+            "r": 1
+          },
+          "type": "polluted"
+        },
+        "3,-3": {
+          "coord": {
+            "q": 3,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "3,-2": {
+          "coord": {
+            "q": 3,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "3,-1": {
+          "coord": {
+            "q": 3,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "3,0": {
+          "coord": {
+            "q": 3,
+            "r": 0
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_0"
+        }
+      },
+      "nutrients": [
+        "nutrient_0",
+        "nutrient_1"
+      ],
+      "connectedNutrients": [],
+      "startCoord": {
+        "q": 0,
+        "r": 0
+      },
+      "myceliumCells": [
+        {
+          "q": 0,
+          "r": 0
+        }
+      ],
+      "steps": 0,
+      "optimalSteps": 7,
+      "status": "playing",
+      "createdAt": 1781666648698,
+      "updatedAt": 1781666648699
+    },
+    "4a47a46d-5c58-4089-9078-b9b639bb740d": {
+      "id": "4a47a46d-5c58-4089-9078-b9b639bb740d",
+      "level": 1,
+      "gridRadius": 3,
+      "cells": {
+        "-3,0": {
+          "coord": {
+            "q": -3,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-3,1": {
+          "coord": {
+            "q": -3,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-3,2": {
+          "coord": {
+            "q": -3,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-3,3": {
+          "coord": {
+            "q": -3,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-2,-1": {
+          "coord": {
+            "q": -2,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-2,0": {
+          "coord": {
+            "q": -2,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-2,1": {
+          "coord": {
+            "q": -2,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-2,2": {
+          "coord": {
+            "q": -2,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-2,3": {
+          "coord": {
+            "q": -2,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-1,-2": {
+          "coord": {
+            "q": -1,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "-1,-1": {
+          "coord": {
+            "q": -1,
+            "r": -1
+          },
+          "type": "polluted"
+        },
+        "-1,0": {
+          "coord": {
+            "q": -1,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-1,1": {
+          "coord": {
+            "q": -1,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-1,2": {
+          "coord": {
+            "q": -1,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-1,3": {
+          "coord": {
+            "q": -1,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "0,-3": {
+          "coord": {
+            "q": 0,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "0,-2": {
+          "coord": {
+            "q": 0,
+            "r": -2
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_1"
+        },
+        "0,-1": {
+          "coord": {
+            "q": 0,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "0,0": {
+          "coord": {
+            "q": 0,
+            "r": 0
+          },
+          "type": "start"
+        },
+        "0,1": {
+          "coord": {
+            "q": 0,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "0,2": {
+          "coord": {
+            "q": 0,
+            "r": 2
+          },
+          "type": "polluted"
+        },
+        "0,3": {
+          "coord": {
+            "q": 0,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "1,-3": {
+          "coord": {
+            "q": 1,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "1,-2": {
+          "coord": {
+            "q": 1,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "1,-1": {
+          "coord": {
+            "q": 1,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "1,0": {
+          "coord": {
+            "q": 1,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "1,1": {
+          "coord": {
+            "q": 1,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "1,2": {
+          "coord": {
+            "q": 1,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "2,-3": {
+          "coord": {
+            "q": 2,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "2,-2": {
+          "coord": {
+            "q": 2,
+            "r": -2
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_0"
+        },
+        "2,-1": {
+          "coord": {
+            "q": 2,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "2,0": {
+          "coord": {
+            "q": 2,
+            "r": 0
+          },
+          "type": "polluted"
+        },
+        "2,1": {
+          "coord": {
+            "q": 2,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "3,-3": {
+          "coord": {
+            "q": 3,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "3,-2": {
+          "coord": {
+            "q": 3,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "3,-1": {
+          "coord": {
+            "q": 3,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "3,0": {
+          "coord": {
+            "q": 3,
+            "r": 0
+          },
+          "type": "empty"
+        }
+      },
+      "nutrients": [
+        "nutrient_0",
+        "nutrient_1"
+      ],
+      "connectedNutrients": [],
+      "startCoord": {
+        "q": 0,
+        "r": 0
+      },
+      "myceliumCells": [
+        {
+          "q": 0,
+          "r": 0
+        }
+      ],
+      "steps": 0,
+      "optimalSteps": 4,
+      "status": "playing",
+      "createdAt": 1781666717002,
+      "updatedAt": 1781666717003
+    },
+    "bfa5769a-1e07-4e3c-9d5d-220c3e00ce45": {
+      "id": "bfa5769a-1e07-4e3c-9d5d-220c3e00ce45",
+      "level": 1,
+      "gridRadius": 3,
+      "cells": {
+        "-3,0": {
+          "coord": {
+            "q": -3,
+            "r": 0
+          },
+          "type": "polluted"
+        },
+        "-3,1": {
+          "coord": {
+            "q": -3,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-3,2": {
+          "coord": {
+            "q": -3,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-3,3": {
+          "coord": {
+            "q": -3,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-2,-1": {
+          "coord": {
+            "q": -2,
+            "r": -1
+          },
+          "type": "polluted"
+        },
+        "-2,0": {
+          "coord": {
+            "q": -2,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-2,1": {
+          "coord": {
+            "q": -2,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-2,2": {
+          "coord": {
+            "q": -2,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-2,3": {
+          "coord": {
+            "q": -2,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-1,-2": {
+          "coord": {
+            "q": -1,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "-1,-1": {
+          "coord": {
+            "q": -1,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-1,0": {
+          "coord": {
+            "q": -1,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-1,1": {
+          "coord": {
+            "q": -1,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-1,2": {
+          "coord": {
+            "q": -1,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-1,3": {
+          "coord": {
+            "q": -1,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "0,-3": {
+          "coord": {
+            "q": 0,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "0,-2": {
+          "coord": {
+            "q": 0,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "0,-1": {
+          "coord": {
+            "q": 0,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "0,0": {
+          "coord": {
+            "q": 0,
+            "r": 0
+          },
+          "type": "start"
+        },
+        "0,1": {
+          "coord": {
+            "q": 0,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "0,2": {
+          "coord": {
+            "q": 0,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "0,3": {
+          "coord": {
+            "q": 0,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "1,-3": {
+          "coord": {
+            "q": 1,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "1,-2": {
+          "coord": {
+            "q": 1,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "1,-1": {
+          "coord": {
+            "q": 1,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "1,0": {
+          "coord": {
+            "q": 1,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "1,1": {
+          "coord": {
+            "q": 1,
+            "r": 1
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_0"
+        },
+        "1,2": {
+          "coord": {
+            "q": 1,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "2,-3": {
+          "coord": {
+            "q": 2,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "2,-2": {
+          "coord": {
+            "q": 2,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "2,-1": {
+          "coord": {
+            "q": 2,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "2,0": {
+          "coord": {
+            "q": 2,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "2,1": {
+          "coord": {
+            "q": 2,
+            "r": 1
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_1"
+        },
+        "3,-3": {
+          "coord": {
+            "q": 3,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "3,-2": {
+          "coord": {
+            "q": 3,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "3,-1": {
+          "coord": {
+            "q": 3,
+            "r": -1
+          },
+          "type": "polluted"
+        },
+        "3,0": {
+          "coord": {
+            "q": 3,
+            "r": 0
+          },
+          "type": "empty"
+        }
+      },
+      "nutrients": [
+        "nutrient_0",
+        "nutrient_1"
+      ],
+      "connectedNutrients": [],
+      "startCoord": {
+        "q": 0,
+        "r": 0
+      },
+      "myceliumCells": [
+        {
+          "q": 0,
+          "r": 0
+        }
+      ],
+      "steps": 0,
+      "optimalSteps": 3,
+      "status": "playing",
+      "createdAt": 1781666763612,
+      "updatedAt": 1781666763613
+    },
+    "baa57fe0-5ce8-4b91-8f92-6582f9f2c0cd": {
+      "id": "baa57fe0-5ce8-4b91-8f92-6582f9f2c0cd",
+      "level": 5,
+      "gridRadius": 6,
+      "cells": {
+        "-6,0": {
+          "coord": {
+            "q": -6,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-6,1": {
+          "coord": {
+            "q": -6,
+            "r": 1
+          },
+          "type": "polluted"
+        },
+        "-6,2": {
+          "coord": {
+            "q": -6,
+            "r": 2
+          },
+          "type": "polluted"
+        },
+        "-6,3": {
+          "coord": {
+            "q": -6,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-6,4": {
+          "coord": {
+            "q": -6,
+            "r": 4
+          },
+          "type": "empty"
+        },
+        "-6,5": {
+          "coord": {
+            "q": -6,
+            "r": 5
+          },
+          "type": "empty"
+        },
+        "-6,6": {
+          "coord": {
+            "q": -6,
+            "r": 6
+          },
+          "type": "empty"
+        },
+        "-5,-1": {
+          "coord": {
+            "q": -5,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-5,0": {
+          "coord": {
+            "q": -5,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-5,1": {
+          "coord": {
+            "q": -5,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-5,2": {
+          "coord": {
+            "q": -5,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-5,3": {
+          "coord": {
+            "q": -5,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-5,4": {
+          "coord": {
+            "q": -5,
+            "r": 4
+          },
+          "type": "empty"
+        },
+        "-5,5": {
+          "coord": {
+            "q": -5,
+            "r": 5
+          },
+          "type": "polluted"
+        },
+        "-5,6": {
+          "coord": {
+            "q": -5,
+            "r": 6
+          },
+          "type": "empty"
+        },
+        "-4,-2": {
+          "coord": {
+            "q": -4,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "-4,-1": {
+          "coord": {
+            "q": -4,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-4,0": {
+          "coord": {
+            "q": -4,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-4,1": {
+          "coord": {
+            "q": -4,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-4,2": {
+          "coord": {
+            "q": -4,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-4,3": {
+          "coord": {
+            "q": -4,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-4,4": {
+          "coord": {
+            "q": -4,
+            "r": 4
+          },
+          "type": "empty"
+        },
+        "-4,5": {
+          "coord": {
+            "q": -4,
+            "r": 5
+          },
+          "type": "empty"
+        },
+        "-4,6": {
+          "coord": {
+            "q": -4,
+            "r": 6
+          },
+          "type": "empty"
+        },
+        "-3,-3": {
+          "coord": {
+            "q": -3,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "-3,-2": {
+          "coord": {
+            "q": -3,
+            "r": -2
+          },
+          "type": "polluted"
+        },
+        "-3,-1": {
+          "coord": {
+            "q": -3,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-3,0": {
+          "coord": {
+            "q": -3,
+            "r": 0
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_0"
+        },
+        "-3,1": {
+          "coord": {
+            "q": -3,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-3,2": {
+          "coord": {
+            "q": -3,
+            "r": 2
+          },
+          "type": "polluted"
+        },
+        "-3,3": {
+          "coord": {
+            "q": -3,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-3,4": {
+          "coord": {
+            "q": -3,
+            "r": 4
+          },
+          "type": "empty"
+        },
+        "-3,5": {
+          "coord": {
+            "q": -3,
+            "r": 5
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_2"
+        },
+        "-3,6": {
+          "coord": {
+            "q": -3,
+            "r": 6
+          },
+          "type": "empty"
+        },
+        "-2,-4": {
+          "coord": {
+            "q": -2,
+            "r": -4
+          },
+          "type": "empty"
+        },
+        "-2,-3": {
+          "coord": {
+            "q": -2,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "-2,-2": {
+          "coord": {
+            "q": -2,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "-2,-1": {
+          "coord": {
+            "q": -2,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-2,0": {
+          "coord": {
+            "q": -2,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-2,1": {
+          "coord": {
+            "q": -2,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-2,2": {
+          "coord": {
+            "q": -2,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-2,3": {
+          "coord": {
+            "q": -2,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "-2,4": {
+          "coord": {
+            "q": -2,
+            "r": 4
+          },
+          "type": "empty"
+        },
+        "-2,5": {
+          "coord": {
+            "q": -2,
+            "r": 5
+          },
+          "type": "empty"
+        },
+        "-2,6": {
+          "coord": {
+            "q": -2,
+            "r": 6
+          },
+          "type": "empty"
+        },
+        "-1,-5": {
+          "coord": {
+            "q": -1,
+            "r": -5
+          },
+          "type": "polluted"
+        },
+        "-1,-4": {
+          "coord": {
+            "q": -1,
+            "r": -4
+          },
+          "type": "empty"
+        },
+        "-1,-3": {
+          "coord": {
+            "q": -1,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "-1,-2": {
+          "coord": {
+            "q": -1,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "-1,-1": {
+          "coord": {
+            "q": -1,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "-1,0": {
+          "coord": {
+            "q": -1,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "-1,1": {
+          "coord": {
+            "q": -1,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "-1,2": {
+          "coord": {
+            "q": -1,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "-1,3": {
+          "coord": {
+            "q": -1,
+            "r": 3
+          },
+          "type": "polluted"
+        },
+        "-1,4": {
+          "coord": {
+            "q": -1,
+            "r": 4
+          },
+          "type": "empty"
+        },
+        "-1,5": {
+          "coord": {
+            "q": -1,
+            "r": 5
+          },
+          "type": "polluted"
+        },
+        "-1,6": {
+          "coord": {
+            "q": -1,
+            "r": 6
+          },
+          "type": "empty"
+        },
+        "0,-6": {
+          "coord": {
+            "q": 0,
+            "r": -6
+          },
+          "type": "empty"
+        },
+        "0,-5": {
+          "coord": {
+            "q": 0,
+            "r": -5
+          },
+          "type": "empty"
+        },
+        "0,-4": {
+          "coord": {
+            "q": 0,
+            "r": -4
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_4"
+        },
+        "0,-3": {
+          "coord": {
+            "q": 0,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "0,-2": {
+          "coord": {
+            "q": 0,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "0,-1": {
+          "coord": {
+            "q": 0,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "0,0": {
+          "coord": {
+            "q": 0,
+            "r": 0
+          },
+          "type": "start"
+        },
+        "0,1": {
+          "coord": {
+            "q": 0,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "0,2": {
+          "coord": {
+            "q": 0,
+            "r": 2
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_3"
+        },
+        "0,3": {
+          "coord": {
+            "q": 0,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "0,4": {
+          "coord": {
+            "q": 0,
+            "r": 4
+          },
+          "type": "empty"
+        },
+        "0,5": {
+          "coord": {
+            "q": 0,
+            "r": 5
+          },
+          "type": "polluted"
+        },
+        "0,6": {
+          "coord": {
+            "q": 0,
+            "r": 6
+          },
+          "type": "empty"
+        },
+        "1,-6": {
+          "coord": {
+            "q": 1,
+            "r": -6
+          },
+          "type": "empty"
+        },
+        "1,-5": {
+          "coord": {
+            "q": 1,
+            "r": -5
+          },
+          "type": "empty"
+        },
+        "1,-4": {
+          "coord": {
+            "q": 1,
+            "r": -4
+          },
+          "type": "empty"
+        },
+        "1,-3": {
+          "coord": {
+            "q": 1,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "1,-2": {
+          "coord": {
+            "q": 1,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "1,-1": {
+          "coord": {
+            "q": 1,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "1,0": {
+          "coord": {
+            "q": 1,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "1,1": {
+          "coord": {
+            "q": 1,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "1,2": {
+          "coord": {
+            "q": 1,
+            "r": 2
+          },
+          "type": "polluted"
+        },
+        "1,3": {
+          "coord": {
+            "q": 1,
+            "r": 3
+          },
+          "type": "polluted"
+        },
+        "1,4": {
+          "coord": {
+            "q": 1,
+            "r": 4
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_1"
+        },
+        "1,5": {
+          "coord": {
+            "q": 1,
+            "r": 5
+          },
+          "type": "empty"
+        },
+        "2,-6": {
+          "coord": {
+            "q": 2,
+            "r": -6
+          },
+          "type": "empty"
+        },
+        "2,-5": {
+          "coord": {
+            "q": 2,
+            "r": -5
+          },
+          "type": "polluted"
+        },
+        "2,-4": {
+          "coord": {
+            "q": 2,
+            "r": -4
+          },
+          "type": "empty"
+        },
+        "2,-3": {
+          "coord": {
+            "q": 2,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "2,-2": {
+          "coord": {
+            "q": 2,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "2,-1": {
+          "coord": {
+            "q": 2,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "2,0": {
+          "coord": {
+            "q": 2,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "2,1": {
+          "coord": {
+            "q": 2,
+            "r": 1
+          },
+          "type": "polluted"
+        },
+        "2,2": {
+          "coord": {
+            "q": 2,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "2,3": {
+          "coord": {
+            "q": 2,
+            "r": 3
+          },
+          "type": "polluted"
+        },
+        "2,4": {
+          "coord": {
+            "q": 2,
+            "r": 4
+          },
+          "type": "empty"
+        },
+        "3,-6": {
+          "coord": {
+            "q": 3,
+            "r": -6
+          },
+          "type": "empty"
+        },
+        "3,-5": {
+          "coord": {
+            "q": 3,
+            "r": -5
+          },
+          "type": "polluted"
+        },
+        "3,-4": {
+          "coord": {
+            "q": 3,
+            "r": -4
+          },
+          "type": "polluted"
+        },
+        "3,-3": {
+          "coord": {
+            "q": 3,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "3,-2": {
+          "coord": {
+            "q": 3,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "3,-1": {
+          "coord": {
+            "q": 3,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "3,0": {
+          "coord": {
+            "q": 3,
+            "r": 0
+          },
+          "type": "polluted"
+        },
+        "3,1": {
+          "coord": {
+            "q": 3,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "3,2": {
+          "coord": {
+            "q": 3,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "3,3": {
+          "coord": {
+            "q": 3,
+            "r": 3
+          },
+          "type": "empty"
+        },
+        "4,-6": {
+          "coord": {
+            "q": 4,
+            "r": -6
+          },
+          "type": "empty"
+        },
+        "4,-5": {
+          "coord": {
+            "q": 4,
+            "r": -5
+          },
+          "type": "polluted"
+        },
+        "4,-4": {
+          "coord": {
+            "q": 4,
+            "r": -4
+          },
+          "type": "empty"
+        },
+        "4,-3": {
+          "coord": {
+            "q": 4,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "4,-2": {
+          "coord": {
+            "q": 4,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "4,-1": {
+          "coord": {
+            "q": 4,
+            "r": -1
+          },
+          "type": "polluted"
+        },
+        "4,0": {
+          "coord": {
+            "q": 4,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "4,1": {
+          "coord": {
+            "q": 4,
+            "r": 1
+          },
+          "type": "nutrient",
+          "nutrientId": "nutrient_5"
+        },
+        "4,2": {
+          "coord": {
+            "q": 4,
+            "r": 2
+          },
+          "type": "empty"
+        },
+        "5,-6": {
+          "coord": {
+            "q": 5,
+            "r": -6
+          },
+          "type": "polluted"
+        },
+        "5,-5": {
+          "coord": {
+            "q": 5,
+            "r": -5
+          },
+          "type": "empty"
+        },
+        "5,-4": {
+          "coord": {
+            "q": 5,
+            "r": -4
+          },
+          "type": "empty"
+        },
+        "5,-3": {
+          "coord": {
+            "q": 5,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "5,-2": {
+          "coord": {
+            "q": 5,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "5,-1": {
+          "coord": {
+            "q": 5,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "5,0": {
+          "coord": {
+            "q": 5,
+            "r": 0
+          },
+          "type": "empty"
+        },
+        "5,1": {
+          "coord": {
+            "q": 5,
+            "r": 1
+          },
+          "type": "empty"
+        },
+        "6,-6": {
+          "coord": {
+            "q": 6,
+            "r": -6
+          },
+          "type": "empty"
+        },
+        "6,-5": {
+          "coord": {
+            "q": 6,
+            "r": -5
+          },
+          "type": "empty"
+        },
+        "6,-4": {
+          "coord": {
+            "q": 6,
+            "r": -4
+          },
+          "type": "empty"
+        },
+        "6,-3": {
+          "coord": {
+            "q": 6,
+            "r": -3
+          },
+          "type": "empty"
+        },
+        "6,-2": {
+          "coord": {
+            "q": 6,
+            "r": -2
+          },
+          "type": "empty"
+        },
+        "6,-1": {
+          "coord": {
+            "q": 6,
+            "r": -1
+          },
+          "type": "empty"
+        },
+        "6,0": {
+          "coord": {
+            "q": 6,
+            "r": 0
+          },
+          "type": "empty"
+        }
+      },
+      "nutrients": [
+        "nutrient_0",
+        "nutrient_1",
+        "nutrient_2",
+        "nutrient_3",
+        "nutrient_4",
+        "nutrient_5"
+      ],
+      "connectedNutrients": [],
+      "startCoord": {
+        "q": 0,
+        "r": 0
+      },
+      "myceliumCells": [
+        {
+          "q": 0,
+          "r": 0
+        }
+      ],
+      "steps": 0,
+      "optimalSteps": 25,
+      "status": "playing",
+      "createdAt": 1781666797742,
+      "updatedAt": 1781666797743
     }
   }
 }

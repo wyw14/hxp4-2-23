@@ -36,14 +36,18 @@ export class HexGridRenderer {
   private reachableKeys = new Set<string>();
   private offsetX = 0;
   private offsetY = 0;
-  private baseWidth = 0;
-  private baseHeight = 0;
+
+  private gridWidth = 0;
+  private gridHeight = 0;
+  private svgWidth = 0;
+  private svgHeight = 0;
 
   private scale = 1;
   private panX = 0;
   private panY = 0;
+  private defaultScale = 1;
   private minScale = 0.3;
-  private maxScale = 2.5;
+  private maxScale = 3;
   private scaleStep = 0.08;
 
   private isDragging = false;
@@ -88,6 +92,7 @@ export class HexGridRenderer {
     this.gameState = game;
     this.updateReachable();
     this.render();
+    this.resetView();
   }
 
   private updateReachable(): void {
@@ -125,16 +130,31 @@ export class HexGridRenderer {
     }
 
     const padding = 20;
-    const width = maxX - minX + padding * 2;
-    const height = maxY - minY + padding * 2;
+    this.gridWidth = maxX - minX + padding * 2;
+    this.gridHeight = maxY - minY + padding * 2;
     this.offsetX = -minX + padding;
     this.offsetY = -minY + padding;
-    this.baseWidth = width;
-    this.baseHeight = height;
 
-    this.svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
-    this.svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
-    this.svg.style.maxWidth = '100%';
+    const containerRect = this.container.getBoundingClientRect();
+    const maxContainerWidth = Math.min(containerRect.width || 900, 900);
+    const maxContainerHeight = Math.min(window.innerHeight * 0.75, 700);
+
+    this.defaultScale = Math.min(
+      maxContainerWidth / this.gridWidth,
+      maxContainerHeight / this.gridHeight,
+      1
+    );
+
+    this.svgWidth = this.gridWidth;
+    this.svgHeight = this.gridHeight;
+
+    this.svg.setAttribute('viewBox', `0 0 ${this.svgWidth} ${this.svgHeight}`);
+    this.svg.setAttribute('width', String(this.svgWidth));
+    this.svg.setAttribute('height', String(this.svgHeight));
+
+    this.svg.style.width = `${this.svgWidth}px`;
+    this.svg.style.height = `${this.svgHeight}px`;
+    this.svg.style.maxWidth = 'none';
     this.svg.style.height = 'auto';
 
     while (this.rootGroup.firstChild) {
@@ -192,6 +212,7 @@ export class HexGridRenderer {
     g.addEventListener('click', (e) => {
       if (this.hasDragged) {
         e.stopPropagation();
+        e.preventDefault();
         return;
       }
       if (this.onCellClick) {
@@ -199,7 +220,7 @@ export class HexGridRenderer {
       }
     });
 
-    g.addEventListener('mouseenter', (e) => {
+    g.addEventListener('mouseenter', () => {
       if (this.isDragging) return;
       if (this.onCellHover) {
         const screenPixel = this.svgToScreen({ x: cx, y: cy });
@@ -357,18 +378,16 @@ export class HexGridRenderer {
     e.stopPropagation();
 
     const rect = this.svg.getBoundingClientRect();
-    const mouseX = e.clientX - rect.left;
-    const mouseY = e.clientY - rect.top;
-
-    const svgPoint = this.screenToSvg({ x: mouseX, y: mouseY });
+    const mouseSvgX = (e.clientX - rect.left) * (this.svgWidth / rect.width);
+    const mouseSvgY = (e.clientY - rect.top) * (this.svgHeight / rect.height);
 
     const delta = e.deltaY > 0 ? -this.scaleStep : this.scaleStep;
     const newScale = Math.max(this.minScale, Math.min(this.maxScale, this.scale + delta));
 
     if (newScale !== this.scale) {
       const scaleRatio = newScale / this.scale;
-      this.panX = svgPoint.x - (svgPoint.x - this.panX) * scaleRatio;
-      this.panY = svgPoint.y - (svgPoint.y - this.panY) * scaleRatio;
+      this.panX = mouseSvgX - (mouseSvgX - this.panX) * scaleRatio;
+      this.panY = mouseSvgY - (mouseSvgY - this.panY) * scaleRatio;
       this.scale = newScale;
       this.updateTransform();
     }
@@ -403,8 +422,8 @@ export class HexGridRenderer {
 
     if (this.hasDragged) {
       const rect = this.svg.getBoundingClientRect();
-      const svgScaleX = this.baseWidth / rect.width;
-      const svgScaleY = this.baseHeight / rect.height;
+      const svgScaleX = this.svgWidth / rect.width;
+      const svgScaleY = this.svgHeight / rect.height;
 
       this.panX = this.dragStartPanX + dx * svgScaleX;
       this.panY = this.dragStartPanY + dy * svgScaleY;
@@ -429,28 +448,18 @@ export class HexGridRenderer {
 
   private svgToScreen(svgCoord: PixelCoord): PixelCoord {
     const rect = this.svg.getBoundingClientRect();
-    const scaleX = rect.width / this.baseWidth;
-    const scaleY = rect.height / this.baseHeight;
 
-    const transformedX = (svgCoord.x * this.scale + this.panX) * scaleX + rect.left;
-    const transformedY = (svgCoord.y * this.scale + this.panY) * scaleY + rect.top;
+    const transformedX = svgCoord.x * this.scale + this.panX;
+    const transformedY = svgCoord.y * this.scale + this.panY;
 
-    return { x: transformedX, y: transformedY };
-  }
+    const screenX = transformedX * (rect.width / this.svgWidth) + rect.left;
+    const screenY = transformedY * (rect.height / this.svgHeight) + rect.top;
 
-  private screenToSvg(screenCoord: PixelCoord): PixelCoord {
-    const rect = this.svg.getBoundingClientRect();
-    const scaleX = rect.width / this.baseWidth;
-    const scaleY = rect.height / this.baseHeight;
-
-    const x = (screenCoord.x / scaleX - this.panX) / this.scale;
-    const y = (screenCoord.y / scaleY - this.panY) / this.scale;
-
-    return { x, y };
+    return { x: screenX, y: screenY };
   }
 
   resetView(): void {
-    this.scale = 1;
+    this.scale = this.defaultScale;
     this.panX = 0;
     this.panY = 0;
     this.updateTransform();
