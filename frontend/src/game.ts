@@ -179,11 +179,25 @@ export class FungiGame {
     resetBtn.onclick = () => this.handleReset();
     controls.appendChild(resetBtn);
 
+    const centerBtn = document.createElement('button');
+    centerBtn.className = 'btn btn-secondary';
+    centerBtn.innerHTML = '🎯 居中视图';
+    centerBtn.onclick = () => this.handleCenterView();
+    controls.appendChild(centerBtn);
+
     const newGameBtn = document.createElement('button');
     newGameBtn.className = 'btn btn-primary';
     newGameBtn.innerHTML = '🎮 新游戏';
     newGameBtn.onclick = () => this.startNewGame(this.selectedLevel);
     controls.appendChild(newGameBtn);
+
+    const viewHint = document.createElement('div');
+    viewHint.className = 'view-hint';
+    viewHint.innerHTML = `
+      <div class="view-hint-item"><span class="hint-key">滚轮</span> 缩放地图</div>
+      <div class="view-hint-item"><span class="hint-key">拖拽</span> 移动视角</div>
+    `;
+    controls.appendChild(viewHint);
 
     section.appendChild(controls);
     return section;
@@ -418,6 +432,11 @@ export class FungiGame {
     } finally {
       this.setProcessing(false);
     }
+  }
+
+  private handleCenterView(): void {
+    this.hexGrid.resetView();
+    this.showMessage('🎯 视图已居中', 'info');
   }
 
   private showMessage(text: string, type: MessageType = 'info'): void {

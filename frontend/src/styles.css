@@ -406,6 +406,47 @@ body {
   100% { transform: scale(1); }
 }
 
+.view-hint {
+  margin-top: 16px;
+  padding: 12px;
+  background: rgba(95, 168, 211, 0.08);
+  border: 1px solid rgba(95, 168, 211, 0.15);
+  border-radius: 10px;
+}
+
+.view-hint-item {
+  font-size: 12px;
+  color: #8a8a9a;
+  padding: 4px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hint-key {
+  background: rgba(126, 217, 87, 0.15);
+  color: #7ed957;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid rgba(126, 217, 87, 0.3);
+}
+
+.hex-svg-wrapper {
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.hex-svg-wrapper:active {
+  cursor: grabbing;
+}
+
+.hex-root-group {
+  transform-origin: center center;
+}
+
 @media (max-width: 960px) {
   .game-container {
     flex-direction: column;

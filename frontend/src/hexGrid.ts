@@ -26,6 +26,7 @@ const COLORS = {
 export class HexGridRenderer {
   private container: HTMLElement;
   private svg: SVGSVGElement;
+  private rootGroup: SVGGElement;
   private size: number;
   private gameState: GameState | null = null;
   private onCellClick?: (coord: HexCoord) => void;
@@ -35,6 +36,29 @@ export class HexGridRenderer {
   private reachableKeys = new Set<string>();
   private offsetX = 0;
   private offsetY = 0;
+  private baseWidth = 0;
+  private baseHeight = 0;
+
+  private scale = 1;
+  private panX = 0;
+  private panY = 0;
+  private minScale = 0.3;
+  private maxScale = 2.5;
+  private scaleStep = 0.08;
+
+  private isDragging = false;
+  private dragStartX = 0;
+  private dragStartY = 0;
+  private dragStartPanX = 0;
+  private dragStartPanY = 0;
+  private dragThreshold = 5;
+  private hasDragged = false;
+
+  private boundHandleWheel: (e: WheelEvent) => void;
+  private boundHandleMouseDown: (e: MouseEvent) => void;
+  private boundHandleMouseMove: (e: MouseEvent) => void;
+  private boundHandleMouseUp: (e: MouseEvent) => void;
+  private boundHandleMouseLeave: () => void;
 
   constructor(options: HexGridOptions) {
     this.container = options.container;
@@ -42,9 +66,22 @@ export class HexGridRenderer {
     this.onCellClick = options.onCellClick;
     this.onCellHover = options.onCellHover;
 
+    this.boundHandleWheel = (e) => this.handleWheel(e);
+    this.boundHandleMouseDown = (e) => this.handleMouseDown(e);
+    this.boundHandleMouseMove = (e) => this.handleMouseMove(e);
+    this.boundHandleMouseUp = (e) => this.handleMouseUp(e);
+    this.boundHandleMouseLeave = () => this.handleSvgMouseLeave();
+
     this.svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
     this.svg.setAttribute('class', 'hex-svg-wrapper');
+    this.svg.style.cursor = 'grab';
+
+    this.rootGroup = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    this.rootGroup.setAttribute('class', 'hex-root-group');
+    this.svg.appendChild(this.rootGroup);
+
     this.container.appendChild(this.svg);
+    this.setupEventListeners();
   }
 
   setGameState(game: GameState): void {
@@ -92,16 +129,16 @@ export class HexGridRenderer {
     const height = maxY - minY + padding * 2;
     this.offsetX = -minX + padding;
     this.offsetY = -minY + padding;
+    this.baseWidth = width;
+    this.baseHeight = height;
 
     this.svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
-    this.svg.setAttribute('width', String(width));
-    this.svg.setAttribute('height', String(height));
     this.svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
     this.svg.style.maxWidth = '100%';
     this.svg.style.height = 'auto';
 
-    while (this.svg.firstChild) {
-      this.svg.removeChild(this.svg.firstChild);
+    while (this.rootGroup.firstChild) {
+      this.rootGroup.removeChild(this.rootGroup.firstChild);
     }
     this.cellGroups.clear();
 
@@ -111,15 +148,17 @@ export class HexGridRenderer {
       if (!cell) continue;
 
       const g = this.createCellElement(cell);
-      this.svg.appendChild(g);
+      this.rootGroup.appendChild(g);
       this.cellGroups.set(key, g);
     }
 
     this.renderMyceliumConnections();
 
     if (this.pathPreviewGroup) {
-      this.svg.appendChild(this.pathPreviewGroup);
+      this.rootGroup.appendChild(this.pathPreviewGroup);
     }
+
+    this.updateTransform();
   }
 
   private createCellElement(cell: HexCell): SVGGElement {
@@ -150,26 +189,26 @@ export class HexGridRenderer {
 
     this.addCellContent(cell, cx, cy, g);
 
-    g.addEventListener('click', () => {
+    g.addEventListener('click', (e) => {
+      if (this.hasDragged) {
+        e.stopPropagation();
+        return;
+      }
       if (this.onCellClick) {
         this.onCellClick(cell.coord);
       }
     });
 
     g.addEventListener('mouseenter', (e) => {
+      if (this.isDragging) return;
       if (this.onCellHover) {
-        const rect = this.svg.getBoundingClientRect();
-        const scaleX = rect.width / parseFloat(this.svg.getAttribute('width') || '1');
-        const scaleY = rect.height / parseFloat(this.svg.getAttribute('height') || '1');
-        this.onCellHover(cell.coord, {
-          x: cx * scaleX + rect.left,
-          y: cy * scaleY + rect.top,
-        });
+        const screenPixel = this.svgToScreen({ x: cx, y: cy });
+        this.onCellHover(cell.coord, screenPixel);
       }
     });
 
     g.addEventListener('mouseleave', () => {
-      if (this.onCellHover) {
+      if (this.onCellHover && !this.isDragging) {
         this.onCellHover(null, null);
       }
     });
@@ -252,13 +291,13 @@ export class HexGridRenderer {
       }
     }
 
-    this.svg.insertBefore(connections, this.svg.firstChild);
+    this.rootGroup.insertBefore(connections, this.rootGroup.firstChild);
   }
 
   showPathPreview(path: HexCoord[] | null): void {
     if (this.pathPreviewGroup) {
-      if (this.svg.contains(this.pathPreviewGroup)) {
-        this.svg.removeChild(this.pathPreviewGroup);
+      if (this.pathPreviewGroup.parentNode) {
+        this.pathPreviewGroup.parentNode.removeChild(this.pathPreviewGroup);
       }
       this.pathPreviewGroup = null;
     }
@@ -296,10 +335,133 @@ export class HexGridRenderer {
       this.pathPreviewGroup.appendChild(circle);
     }
 
-    this.svg.appendChild(this.pathPreviewGroup);
+    this.rootGroup.appendChild(this.pathPreviewGroup);
+  }
+
+  private setupEventListeners(): void {
+    this.svg.addEventListener('wheel', this.boundHandleWheel, { passive: false });
+    this.svg.addEventListener('mousedown', this.boundHandleMouseDown);
+    window.addEventListener('mousemove', this.boundHandleMouseMove);
+    window.addEventListener('mouseup', this.boundHandleMouseUp);
+    this.svg.addEventListener('mouseleave', this.boundHandleMouseLeave);
+  }
+
+  private handleSvgMouseLeave(): void {
+    if (!this.isDragging && this.onCellHover) {
+      this.onCellHover(null, null);
+    }
+  }
+
+  private handleWheel(e: WheelEvent): void {
+    e.preventDefault();
+    e.stopPropagation();
+
+    const rect = this.svg.getBoundingClientRect();
+    const mouseX = e.clientX - rect.left;
+    const mouseY = e.clientY - rect.top;
+
+    const svgPoint = this.screenToSvg({ x: mouseX, y: mouseY });
+
+    const delta = e.deltaY > 0 ? -this.scaleStep : this.scaleStep;
+    const newScale = Math.max(this.minScale, Math.min(this.maxScale, this.scale + delta));
+
+    if (newScale !== this.scale) {
+      const scaleRatio = newScale / this.scale;
+      this.panX = svgPoint.x - (svgPoint.x - this.panX) * scaleRatio;
+      this.panY = svgPoint.y - (svgPoint.y - this.panY) * scaleRatio;
+      this.scale = newScale;
+      this.updateTransform();
+    }
+  }
+
+  private handleMouseDown(e: MouseEvent): void {
+    if (e.button !== 0) return;
+    e.preventDefault();
+
+    this.isDragging = true;
+    this.hasDragged = false;
+    this.dragStartX = e.clientX;
+    this.dragStartY = e.clientY;
+    this.dragStartPanX = this.panX;
+    this.dragStartPanY = this.panY;
+    this.svg.style.cursor = 'grabbing';
+
+    if (this.onCellHover) {
+      this.onCellHover(null, null);
+    }
+  }
+
+  private handleMouseMove(e: MouseEvent): void {
+    if (!this.isDragging) return;
+
+    const dx = e.clientX - this.dragStartX;
+    const dy = e.clientY - this.dragStartY;
+
+    if (!this.hasDragged && (Math.abs(dx) > this.dragThreshold || Math.abs(dy) > this.dragThreshold)) {
+      this.hasDragged = true;
+    }
+
+    if (this.hasDragged) {
+      const rect = this.svg.getBoundingClientRect();
+      const svgScaleX = this.baseWidth / rect.width;
+      const svgScaleY = this.baseHeight / rect.height;
+
+      this.panX = this.dragStartPanX + dx * svgScaleX;
+      this.panY = this.dragStartPanY + dy * svgScaleY;
+      this.updateTransform();
+    }
+  }
+
+  private handleMouseUp(e: MouseEvent): void {
+    if (!this.isDragging) return;
+
+    this.isDragging = false;
+    this.svg.style.cursor = 'grab';
+
+    setTimeout(() => {
+      this.hasDragged = false;
+    }, 0);
+  }
+
+  private updateTransform(): void {
+    this.rootGroup.setAttribute('transform', `translate(${this.panX}, ${this.panY}) scale(${this.scale})`);
+  }
+
+  private svgToScreen(svgCoord: PixelCoord): PixelCoord {
+    const rect = this.svg.getBoundingClientRect();
+    const scaleX = rect.width / this.baseWidth;
+    const scaleY = rect.height / this.baseHeight;
+
+    const transformedX = (svgCoord.x * this.scale + this.panX) * scaleX + rect.left;
+    const transformedY = (svgCoord.y * this.scale + this.panY) * scaleY + rect.top;
+
+    return { x: transformedX, y: transformedY };
+  }
+
+  private screenToSvg(screenCoord: PixelCoord): PixelCoord {
+    const rect = this.svg.getBoundingClientRect();
+    const scaleX = rect.width / this.baseWidth;
+    const scaleY = rect.height / this.baseHeight;
+
+    const x = (screenCoord.x / scaleX - this.panX) / this.scale;
+    const y = (screenCoord.y / scaleY - this.panY) / this.scale;
+
+    return { x, y };
+  }
+
+  resetView(): void {
+    this.scale = 1;
+    this.panX = 0;
+    this.panY = 0;
+    this.updateTransform();
   }
 
   destroy(): void {
+    this.svg.removeEventListener('wheel', this.boundHandleWheel);
+    this.svg.removeEventListener('mousedown', this.boundHandleMouseDown);
+    window.removeEventListener('mousemove', this.boundHandleMouseMove);
+    window.removeEventListener('mouseup', this.boundHandleMouseUp);
+    this.svg.removeEventListener('mouseleave', this.boundHandleMouseLeave);
     if (this.svg.parentNode) {
       this.svg.parentNode.removeChild(this.svg);
     }
